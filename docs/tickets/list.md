@@ -1,19 +1,53 @@
 # 工单列表
 
-共 768 条工单（ABT-786 ~ ABT-15）。
+共 802 条工单（ABT-820 ~ ABT-15）。
 
 | 工单号 | 主题 | 日期 | 状态 |
 |---|---|---|---|
-| [ABT-786](ABT-786.md) | ["【\[客户S\]】USB_AUDIO 试用96K后扫频出现高频下掉"](ABT-786.md) | 2026/08/28 17:43 | Working |
-| [ABT-785](ABT-785.md) | ["AB1577AM/M ECPM-96 patch"](ABT-785.md) | 2026/08/27 11:12 | Waiting for customer |
-| [ABT-784](ABT-784.md) | ["AB1565 V5.9.0 LINE通话效果差"](ABT-784.md) | 2026/08/26 18:11 | Working |
-| [ABT-783](ABT-783.md) | ["【\[客户J\]】AB1571AM smart adaptive ANC 切换"](ABT-783.md) | 2026/08/21 14:49 | Working |
-| [ABT-782](ABT-782.md) | ["\[客户R\] 项目请求 smart adaptive ANC"](ABT-782.md) | 2026/08/21 14:14 | Working |
-| [ABT-781](ABT-781.md) | ["【\[客户J\]】AB1571AM VIVI_PT无法调试"](ABT-781.md) | 2026/08/20 16:19 | Working |
+| [ABT-820](ABT-820.md) | ["\[客户V\]SMNC-08108 AB1577S自适应ANC调试"](ABT-820.md) | 2026/12/03 16:32 | Working |
+| [ABT-819](ABT-819.md) | ["AB157X ECPM-100 ECPM-101 补丁"](ABT-819.md) | 2026/12/02 16:53 | Working |
+| [ABT-818](ABT-818.md) | ["AB1585 full adaptive ANC"](ABT-818.md) | 2026/12/02 15:06 | Working |
+| [ABT-817](ABT-817.md) | ["AB1595 项目咨询"](ABT-817.md) | 2026/12/01 15:37 | Waiting for customer |
+| [ABT-816](ABT-816.md) | ["【\[客户R\]】切换 vividPT 有 pop 声"](ABT-816.md) | 2026/11/27 18:46 | Waiting for customer |
+| [ABT-815](ABT-815.md) | ["AB1585 SDK License"](ABT-815.md) | 2026/11/26 11:08 | Closed |
+| [ABT-814](ABT-814.md) | ["【\[客户S\]】LE audio 使用快退异常"](ABT-814.md) | 2026/11/24 17:32 | Closed |
+| [ABT-813](ABT-813.md) | ["AB1579 系列 SDK license"](ABT-813.md) | 2026/11/24 16:18 | Closed |
+| [ABT-812](ABT-812.md) | ["【\[客户R\]】播放音乐时左右耳不同步"](ABT-812.md) | 2026/11/24 14:48 | Closed |
+| [ABT-811](ABT-811.md) | ["【\[客户R\]】AB1571AM viviPT 听起来效果明显不如 Hybrid PT，没有感受到有通透的效果"](ABT-811.md) | 2026/11/20 16:37 | Closed |
+| [ABT-810](ABT-810.md) | ["AB159x 系列 SDK license"](ABT-810.md) | 2026/11/20 15:01 | Closed |
+| [ABT-809](ABT-809.md) | ["AB158x 系列 SDK license"](ABT-809.md) | 2026/11/20 15:00 | Closed |
+| [ABT-808](ABT-808.md) | ["AB157x 系列 SDK license"](ABT-808.md) | 2026/11/20 11:54 | Closed |
+| [ABT-807](ABT-807.md) | ["AB1579 系列 SDK licence"](ABT-807.md) | 2026/11/20 11:47 | Closed |
+| [ABT-806](ABT-806.md) | ["【\[客户R\]】CTKD 影响 LE audio 连接使用"](ABT-806.md) | 2026/11/18 18:00 | Waiting for customer |
+| [ABT-805](ABT-805.md) | ["【\[客户P\]】OTA 咨询"](ABT-805.md) | 2026/11/18 10:36 | Closed |
+| [ABT-804](ABT-804.md) | ["【\[客户R\]】GFP 测试 Public Key Based Pairing Failed in Non-Discoverable Mode"](ABT-804.md) | 2026/11/16 16:16 | Closed |
+| [ABT-803](ABT-803.md) | ["【\[客户R\]】GFP 测试 Account Key Broadcasting & Rotation of RPA"](ABT-803.md) | 2026/11/13 12:16 | Working |
+| [ABT-802](ABT-802.md) | ["AB1579 系列 SDK licence"](ABT-802.md) | 2026/11/12 18:32 | Closed |
+| [ABT-801](ABT-801.md) | ["【\[客户R\]】GFP 测试 Key Based Request Flags Reserved Bit verification"](ABT-801.md) | 2026/11/12 17:05 | Closed |
+| [ABT-800](ABT-800.md) | ["【\[客户R\]】AB1571AM BQB fail"](ABT-800.md) | 2026/11/10 11:09 | Closed |
+| [ABT-799](ABT-799.md) | ["AB1579 系列 SDK licence"](ABT-799.md) | 2026/11/09 11:44 | Closed |
+| [ABT-798](ABT-798.md) | ["AB1585 SDK licence"](ABT-798.md) | 2026/10/22 15:33 | Closed |
+| [ABT-797](ABT-797.md) | ["AB1571AM QDID"](ABT-797.md) | 2026/10/22 14:27 | Closed |
+| [ABT-796](ABT-796.md) | ["【\[客户R\]】AB1571AM viviPT 切换异常"](ABT-796.md) | 2026/10/22 11:18 | Closed |
+| [ABT-795](ABT-795.md) | ["【\[客户R\]】Windows 11 Swift Pair 异常"](ABT-795.md) | 2026/10/20 15:14 | Closed |
+| [ABT-794](ABT-794.md) | ["【\[客户K\]】AB1571D ULL3 line in 做 I2S 输入"](ABT-794.md) | 2026/10/16 11:53 | Closed |
+| [ABT-793](ABT-793.md) | ["AB1565AM SDK_V5.5.0 BQB认证咨询"](ABT-793.md) | 2026/10/09 15:15 | Closed |
+| [ABT-792](ABT-792.md) | ["【\[客户S\]】USB_AUDIO 试用96K后扫频出现高频下掉后续"](ABT-792.md) | 2026/10/08 15:48 | Closed |
+| [ABT-791](ABT-791.md) | ["【\[客户T\]】A2DP 切换 USB audio 有 noise"](ABT-791.md) | 2026/09/21 10:33 | Closed |
+| [ABT-790](ABT-790.md) | ["AB1577 USB audio 转I2S master输出做HW Loopback"](ABT-790.md) | 2026/09/16 10:34 | Closed |
+| [ABT-789](ABT-789.md) | ["【\[客户P\]】AB1571AM SBOM"](ABT-789.md) | 2026/09/08 10:21 | Closed |
+| [ABT-788](ABT-788.md) | ["【\[客户S\]】修改 ULL3 bitrate 后无声"](ABT-788.md) | 2026/09/04 15:25 | Closed |
+| [ABT-787](ABT-787.md) | ["【\[客户J\]】连接了App 后，无法切换LE Audio"](ABT-787.md) | 2026/09/03 16:27 | Closed |
+| [ABT-786](ABT-786.md) | ["【\[客户S\]】USB_AUDIO 试用96K后扫频出现高频下掉"](ABT-786.md) | 2026/08/28 17:43 | Closed |
+| [ABT-785](ABT-785.md) | ["AB1577AM/M ECPM-96 patch"](ABT-785.md) | 2026/08/27 11:12 | Closed |
+| [ABT-784](ABT-784.md) | ["AB1565 V5.9.0 LINE通话效果差"](ABT-784.md) | 2026/08/26 18:11 | Closed |
+| [ABT-783](ABT-783.md) | ["【\[客户J\]】AB1571AM smart adaptive ANC 切换"](ABT-783.md) | 2026/08/21 14:49 | Closed |
+| [ABT-782](ABT-782.md) | ["\[客户R\] 项目请求 smart adaptive ANC"](ABT-782.md) | 2026/08/21 14:14 | Declined |
+| [ABT-781](ABT-781.md) | ["【\[客户J\]】AB1571AM VIVI_PT无法调试"](ABT-781.md) | 2026/08/20 16:19 | Closed |
 | [ABT-780](ABT-780.md) | ["【\[客户J\]】提供网络安全认证"](ABT-780.md) | 2026/08/13 17:11 | Closed |
 | [ABT-779](ABT-779.md) | ["【\[客户S\]】修改ULD bitrate"](ABT-779.md) | 2026/08/06 15:47 | Closed |
 | [ABT-778](ABT-778.md) | ["\[客户R\] 项目请求viviPT add  on"](ABT-778.md) | 2026/08/06 11:10 | Closed |
-| [ABT-777](ABT-777.md) | ["AB1577M line in 输入到输出的延时咨询"](ABT-777.md) | 2026/08/05 10:59 | Working |
+| [ABT-777](ABT-777.md) | ["AB1577M line in 输入到输出的延时咨询"](ABT-777.md) | 2026/08/05 10:59 | Closed |
 | [ABT-776](ABT-776.md) | ["【\[客户J\]】AB1571AM LE audio 测试咨询"](ABT-776.md) | 2026/08/03 17:33 | Closed |
 | [ABT-775](ABT-775.md) | ["AB1571AM earbuds_ref_design 支持ULL3 "](ABT-775.md) | 2026/08/03 10:20 | Closed |
 | [ABT-774](ABT-774.md) | ["Android App 连接TWS的单边无法获取版本号"](ABT-774.md) | 2026/07/24 16:07 | Closed |
@@ -27,7 +61,7 @@
 | [ABT-766](ABT-766.md) | ["AB1577M line in 改为 SLAVE_IN（后续2）"](ABT-766.md) | 2026/07/08 11:30 | Closed |
 | [ABT-765](ABT-765.md) | ["AB157x系列License申请(Ubuntu)"](ABT-765.md) | 2026/07/07 11:00 | Closed |
 | [ABT-764](ABT-764.md) | ["AB1577S 自适应降噪SDK"](ABT-764.md) | 2026/07/06 11:40 | Closed |
-| [ABT-763](ABT-763.md) | ["【\[客户S\]】AB1577AM SDK5.7.0 动态修改LDAC sample rate(后续)"](ABT-763.md) | 2026/07/03 20:19 | Working |
+| [ABT-763](ABT-763.md) | ["【\[客户S\]】AB1577AM SDK5.7.0 动态修改LDAC sample rate(后续)"](ABT-763.md) | 2026/07/03 20:19 | Closed |
 | [ABT-762](ABT-762.md) | ["AB1565系列License申请"](ABT-762.md) | 2026/07/02 11:14 | Closed |
 | [ABT-761](ABT-761.md) | ["AB157x系列License申请"](ABT-761.md) | 2026/07/01 11:07 | Closed |
 | [ABT-760](ABT-760.md) | ["AB1565系列License申请"](ABT-760.md) | 2026/07/01 11:06 | Closed |
