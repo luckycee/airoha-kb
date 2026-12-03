@@ -106,6 +106,8 @@ def main():
     parser.add_argument("ids", nargs="*", type=int, help="工单号列表（不带 MIUIX1565- 前缀）；与 --range 二选一，--range 优先")
     parser.add_argument("--range", nargs=2, type=int, metavar=("START", "END"), help="下载范围内的所有工单")
     parser.add_argument("--delay", type=float, default=1.5, help="请求间隔秒数（默认 1.5）")
+    parser.add_argument("--max-misses", type=int, default=50,
+                        help="连续 N 个工单号都不存在就停止扫描（新工单号连续，无需每周探测上百个空号）")
     args = parser.parse_args()
 
     if args.range:
@@ -124,7 +126,8 @@ def main():
     })
 
     RAW_DIR.mkdir(exist_ok=True)
-    ok = fail = 0
+    ok = fail = missing = 0
+    miss_streak = 0
     for i, ticket_id in enumerate(ids, 1):
         out = RAW_DIR / f"MIUIX1565-{ticket_id}.html"
         # 增量跳过：只以 raw 是否存在为准（raw 是解析的数据源；
@@ -137,15 +140,25 @@ def main():
             out.write_text(html, encoding="utf-8")
             print(f"[成功] {i}/{len(ids)} MIUIX1565-{ticket_id} ({len(html)//1024} KB)")
             ok += 1
+            miss_streak = 0
         except PermissionError as e:
             print(f"[停止] {e}")
             sys.exit(2)
+        except ValueError as e:
+            # 工单号不存在（Jira 返回占位页）
+            print(f"[不存在] MIUIX1565-{ticket_id}")
+            missing += 1
+            miss_streak += 1
+            if miss_streak >= args.max_misses:
+                print(f"[停止] 连续 {miss_streak} 个工单号不存在，之后的号段不再探测")
+                break
         except Exception as e:
             print(f"[失败] MIUIX1565-{ticket_id}: {e}")
             fail += 1
+            miss_streak = 0
         time.sleep(args.delay + random.uniform(0, 1))  # 礼貌抓取：随机延迟
 
-    print(f"\n完成：成功 {ok}，失败 {fail}。原始 HTML 已保存到 raw/ 目录")
+    print(f"\n完成：成功 {ok}，不存在 {missing}，失败 {fail}。原始 HTML 已保存到 raw/ 目录")
     if fail:
         print("失败工单后续可用同一命令重试（已下载的会自动跳过）")
 

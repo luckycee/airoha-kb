@@ -49,9 +49,12 @@ def build():
         lines.append(f"| [{t['id']}]({link}) | [{title}]({link}) | {t['date']} | {t['status']} |")
     LIST_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    # 首页统计信息
+    # 首页统计信息（数量 + 实际工单区间，避免硬编码的号段过期）
     index = INDEX_FILE.read_text(encoding="utf-8")
     index = re.sub(r"- \*\*工单数量\*\*：[^\n]*", f"- **工单数量**：{len(tickets)} 条", index)
+    if tickets:
+        index = re.sub(r"- \*\*工单范围\*\*：[^\n]*",
+                       f"- **工单范围**：{last} ~ {first}（持续增量更新中）", index)
     INDEX_FILE.write_text(index, encoding="utf-8")
     print(f"[成功] 列表页已更新：{len(tickets)} 条工单")
 
