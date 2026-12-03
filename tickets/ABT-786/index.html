@@ -372,6 +372,223 @@
 <p>[图片: [序列号已隐藏]_30_234.png]</p>
 <p>[附件: HH2563_0828_v0.3.6t8_96kpass.zip]</p>
 </div>
+<div class="reply even">
+<h3 id="20260901-1419-101">2026/09/01 14:19 — [人名101]<a class="headerlink" href="#20260901-1419-101" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏] </p>
+<p>看了这题 <a href="../ABT-722/">ABT-722</a>，最后应该是解决了问题，并且采取了AIR_DOWNLINK_RATE = none的解法。算法和各项测试都没有问题。</p>
+<p>请问为什么还要换回来AIR_DOWNLINK_RATE 96K，这个不是本来就会导致其他问题吗？</p>
+</div>
+<div class="reply odd">
+<h3 id="20260901-1450-2">2026/09/01 14:50 — [人名2]<a class="headerlink" href="#20260901-1450-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名101] ([人名101])</p>
+<p>因为有其他bug，改为96K了，<a href="../ABT-730/">ABT-730</a></p>
+</div>
+<div class="reply even">
+<h3 id="20260902-1659-101">2026/09/02 16:59 — [人名101]<a class="headerlink" href="#20260902-1659-101" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏] </p>
+<p>回看了下之前的jira记录，这个96K掉频是做了<a href="../ABT-741/">ABT-741</a>这操作之后的问题吗？</p>
+<p>也就是做了feature 的移动并且fix 96K，再加Dolby算法后出现的？</p>
+</div>
+<div class="reply odd">
+<h3 id="20260902-1729-101">2026/09/02 17:29 — [人名101]<a class="headerlink" href="#20260902-1729-101" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏] </p>
+<p>帮忙复现下，抓个对比log上来，分别为掉频和不掉频的，一切分析都是需要提供log的~</p>
+<p>thx.</p>
+</div>
+<div class="reply even">
+<h3 id="20260903-1611-2">2026/09/03 16:11 — [人名2]<a class="headerlink" href="#20260903-1611-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名101] ([人名101])</p>
+<p>见附件；</p>
+<p>[附件: OK.7z]</p>
+<p>[附件: NG.7z]</p>
+</div>
+<div class="reply odd">
+<h3 id="20260909-1623-2">2026/09/09 16:23 — [人名2]<a class="headerlink" href="#20260909-1623-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名101] ([人名101])</p>
+<p>这题有更新吗？</p>
+</div>
+<div class="reply even">
+<h3 id="20260909-1647-101">2026/09/09 16:47 — [人名101]<a class="headerlink" href="#20260909-1647-101" title="Permanent link">&para;</a></h3>
+<p>update：</p>
+<p>内部仍在分析，有进展及时更新~</p>
+</div>
+<div class="reply odd">
+<h3 id="20260909-1712-106">2026/09/09 17:12 — [人名106]<a class="headerlink" href="#20260909-1712-106" title="Permanent link">&para;</a></h3>
+<p>Hi,@[邮箱已隐藏]
+请开uart 6M
+audio dump 
+id 如下 ，两个点单独dump，播放一样的测试音频
+37
+81</p>
+</div>
+<div class="reply even">
+<h3 id="20260910-1507-2">2026/09/10 15:07 — [人名2]<a class="headerlink" href="#20260910-1507-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名106] ([人名106])</p>
+<p>dump好了。ng的那个也是分两次抓的。不过不小心文件放一个文件夹了。你看一下。</p>
+<p>[附件: 0.36t6_dump81_37_ok.zip]</p>
+<p>[附件: 0.36t5_dump81_37_ng.zip]</p>
+</div>
+<div class="reply odd">
+<h3 id="20260910-1717-106">2026/09/10 17:17 — [人名106]<a class="headerlink" href="#20260910-1717-106" title="Permanent link">&para;</a></h3>
+<p>Hi,@[邮箱已隐藏]
+请合入这个patch,
+ [附件: sw_src_interface.diff] 
+抓取dump
+240
+242
+也是分开抓取，NG的就可以
+thanks</p>
+</div>
+<div class="reply even">
+<h3 id="20260911-1806-2">2026/09/11 18:06 — [人名2]<a class="headerlink" href="#20260911-1806-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名106] ([人名106])</p>
+<p>见附件；</p>
+<p>[附件: 240.zip]</p>
+<p>[附件: 242.zip]</p>
+</div>
+<div class="reply odd">
+<h3 id="20260914-1346-101">2026/09/14 13:46 — [人名101]<a class="headerlink" href="#20260914-1346-101" title="Permanent link">&para;</a></h3>
+<p>Hi @[邮箱已隐藏] </p>
+<p>请问之前修改了AIR_DOWNLINK_RATE之后，USB端枚举96K是正常的吗？</p>
+</div>
+<div class="reply even">
+<h3 id="20260915-1021-2">2026/09/15 10:21 — [人名2]<a class="headerlink" href="#20260915-1021-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名101] ([人名101])</p>
+<p>USB 能正常播放的</p>
+</div>
+<div class="reply odd">
+<h3 id="20260916-1055-106">2026/09/16 10:55 — [人名106]<a class="headerlink" href="#20260916-1055-106" title="Permanent link">&para;</a></h3>
+<p>Hi，@[邮箱已隐藏]
+我发现这次和上次抓取的时候音频好像不一样？
+使用相同的音频（最好是你们最先AP测试的那个），尽量不带其他声音，也不要调整音量
+dump的点是，先抓取NG的就可以，一次抓一个点，不然会drop， uart 6M
+81，240，242，91</p>
+</div>
+<div class="reply even">
+<h3 id="20260917-1717-2">2026/09/17 17:17 — [人名2]<a class="headerlink" href="#20260917-1717-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名106] ([人名106])</p>
+<p>见附件。</p>
+<p>[附件: USB_LOG_0917.zip]</p>
+</div>
+<div class="reply odd">
+<h3 id="20260920-1637-106">2026/09/20 16:37 — [人名106]<a class="headerlink" href="#20260920-1637-106" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏]
+我看到swsrc之前有一个feature 0xb2，之前的都没有呢？
+前后不一样这个会影响我们的分析呢</p>
+<p>[图片: image-2026-09-20-16-38-40-697.png] [图片: image-2026-09-20-16-39-01-446.png]</p>
+</div>
+<div class="reply even">
+<h3 id="20260921-1052-101">2026/09/21 10:52 — [人名101]<a class="headerlink" href="#20260921-1052-101" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏] </p>
+<p>帮忙看看这个feature是否是你们自己加的，以及是否有前后feature开关不一致的问题？</p>
+</div>
+<div class="reply odd">
+<h3 id="20260921-1701-106">2026/09/21 17:01 — [人名106]<a class="headerlink" href="#20260921-1701-106" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏]
+如果没加之前就有问题，那请保持FW前后一致性将0xb2移除，抓取dump，这与我们分析才准确</p>
+</div>
+<div class="reply even">
+<h3 id="20260921-1720-2">2026/09/21 17:20 — [人名2]<a class="headerlink" href="#20260921-1720-2" title="Permanent link">&para;</a></h3>
+<p>Hi 两位，</p>
+<p>我已经通知客户。</p>
+</div>
+<div class="reply odd">
+<h3 id="20260921-1843-2">2026/09/21 18:43 — [人名2]<a class="headerlink" href="#20260921-1843-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名106] ([人名106])</p>
+<p>见附件，看是否符合要求。</p>
+<p>[附件: USB_LOG_0921.zip]</p>
+</div>
+<div class="reply even">
+<h3 id="20260922-1033-106">2026/09/22 10:33 — [人名106]<a class="headerlink" href="#20260922-1033-106" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏]
+这份ok，
+原本48K-&gt;48K，你们认为频响ok那个也可以帮忙抓取吗？还是需要对比，看到的东西不符合预期
+确保只修改48k 为96K哦，其他要一样
+OK 版本 81， 37, 39 ，91
+NG 版本  81，37，39 ，91</p>
+</div>
+<div class="reply odd">
+<h3 id="20260922-1732-2">2026/09/22 17:32 — [人名2]<a class="headerlink" href="#20260922-1732-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名106] ([人名106])</p>
+<p>见附件</p>
+<p>[附件: USB_LOG_0922.zip]</p>
+</div>
+<div class="reply even">
+<h3 id="20260923-1528-101">2026/09/23 15:28 — [人名101]<a class="headerlink" href="#20260923-1528-101" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏] </p>
+<p>帮忙放一份你们的FW上来呢，我们内部交叉测试验证下。</p>
+</div>
+<div class="reply odd">
+<h3 id="20260923-1633-2">2026/09/23 16:33 — [人名2]<a class="headerlink" href="#20260923-1633-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名101] ([人名101])</p>
+<p>见附件。</p>
+<p>BT on的时候插USB 短按下POWER 枚举USB audio。FW 是 I2S 输出的；配对名：REAL BLUE PRO 2</p>
+<p>[附件: HH2563_0923T2_96K.zip]</p>
+</div>
+<div class="reply even">
+<h3 id="20260924-1657-106">2026/09/24 16:57 — [人名106]<a class="headerlink" href="#20260924-1657-106" title="Permanent link">&para;</a></h3>
+<p>Hi，@[邮箱已隐藏]
+我们是以0921这份内容来看，看起来在20K附近会降低，但是这个是输入在20K附近降低了，要用超过20K的扫描来测试比较好
+0922这份输入的频响才在8K，附近，这份log要确认是不是播放的测试音频都变了？
+然后你们最初测试的时候是不是播放的音挡不一样？（有AP图的那个）</p>
+<p>你们抓取dump的时候，请用AP扫描的结果对比看看是不是有这题所说的降低，这样dump才有效，0922那份log就明显是不一样的
+保持ok和NG除了smaple rate是48K 96K其他都alian也不要挂自己的算法
+NG的那个份dump 81,240,242,37,91
+OK的那份   81，37，39，91</p>
+</div>
+<div class="reply odd">
+<h3 id="20260924-1729-2">2026/09/24 17:29 — [人名2]<a class="headerlink" href="#20260924-1729-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名106] ([人名106])</p>
+<p>2026/09/23 16:33 提供的FW，你们测试有问题吗？</p>
+</div>
+<div class="reply even">
+<h3 id="20260928-1059-101">2026/09/28 10:59 — [人名101]<a class="headerlink" href="#20260928-1059-101" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏] </p>
+<p>因为是客户那边测试的，需要你们帮忙转达。这几次的抓取的dump都有不一致的情况，会干扰内部分析，之前FW有效但是内部resource紧张，暂时无法复现。帮忙让客户着重注意以下几点复现抓dump:</p>
+<p><em>1. 需要超过20K的扫描，和最开始提jira的测试音频一致，不要频繁更换测试音频</em></p>
+<p><em>2. 不要挂自己的算法，确保只有SDK的默认处理</em></p>
+<p><em>3. 抓dump的时候，把AP也开上，确认不足20K就开始衰减的情况确实发生。附上ap截图</em></p>
+<p>除了smaple rate是48K 96K的差异，其他都需要一致。
+96K NG的那份dump <em>81, 240, 242, 37, 91</em>
+48K OK的那份dump <em>81, 37, 39, 91</em></p>
+<p>确保信息传达到位。</p>
+</div>
+<div class="reply odd">
+<h3 id="20260928-1127-2">2026/09/28 11:27 — [人名2]<a class="headerlink" href="#20260928-1127-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名101] ([人名101])</p>
+<p>好的。基本我都是拷贝你们的内容或者截图给客户的。</p>
+</div>
+<div class="reply even">
+<h3 id="20260928-1837-2">2026/09/28 18:37 — [人名2]<a class="headerlink" href="#20260928-1837-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名101] ([人名101])</p>
+<p>见附件。测试的图和log</p>
+<p>[附件: USB 1 (1).xlsx]</p>
+<p>[附件: USB_0928.7z.002]</p>
+<p>[附件: USB_0928.7z.001]</p>
+<p>[附件: USB_0928.7z.004]</p>
+<p>[附件: USB_0928.7z.003]</p>
+</div>
+<div class="reply odd">
+<h3 id="20260928-1941-106">2026/09/28 19:41 — [人名106]<a class="headerlink" href="#20260928-1941-106" title="Permanent link">&para;</a></h3>
+<p>@[邮箱已隐藏]
+这三个分别表示什么呢
+ [图片: screenshot-1.png]</p>
+</div>
+<div class="reply even">
+<h3 id="20260929-1003-2">2026/09/29 10:03 — [人名2]<a class="headerlink" href="#20260929-1003-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名106] ([人名106])</p>
+<p>两个内容，红色是NG，绿色是OK ；</p>
+</div>
+<div class="reply odd">
+<h3 id="20260929-1811-101">2026/09/29 18:11 — [人名101]<a class="headerlink" href="#20260929-1811-101" title="Permanent link">&para;</a></h3>
+<p>update：</p>
+<p>待内部AA 复查log &amp; dump</p>
+</div>
+<div class="reply even">
+<h3 id="20260930-1225-96">2026/09/30 12:25 — [人名96]<a class="headerlink" href="#20260930-1225-96" title="Permanent link">&para;</a></h3>
+<p>Hi @[邮箱已隐藏] ，</p>
+<p>这题需要国庆节后才能有resource开始看，可以先closed，国庆节后再重新一笔吗？谢谢</p>
+</div>
 <div class="ticket-nav">
 <p><span class="nav-disabled">← 上一个工单</span>　<span class="nav-disabled">→ 下一个工单</span></p>
 </div>

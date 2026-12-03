@@ -495,6 +495,45 @@
 <p>集成parth之后还是会死机，无论播不播音乐。</p>
 <p>[附件: Logging260812_143203_USB-HID.zip]</p>
 </div>
+<div class="reply odd">
+<h3 id="20260825-1104-2">2026/08/25 11:04 — [人名2]<a class="headerlink" href="#20260825-1104-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名123] ([人名123])</p>
+<p>还需要继续帮处理。</p>
+</div>
+<div class="reply even">
+<h3 id="20260901-1041-123">2026/09/01 10:41 — [人名123]<a class="headerlink" href="#20260901-1041-123" title="Permanent link">&para;</a></h3>
+<p>hi, @[邮箱已隐藏] </p>
+<p>不好意思，久等了
+請問這次的死機是必現的嗎?
+從Log來看這在尚未打開a2dp就死機，這跟我們改的patch無關，請問是否有合入其他改動?</p>
+</div>
+<div class="reply odd">
+<h3 id="20260917-1240-6">2026/09/17 12:40 — [人名6]<a class="headerlink" href="#20260917-1240-6" title="Permanent link">&para;</a></h3>
+<p>Hi @[邮箱已隐藏] ，</p>
+<p>这题还有问题吗？没问题今天会先关闭JIRA</p>
+</div>
+<div class="reply even">
+<h3 id="20260917-1451-2">2026/09/17 14:51 — [人名2]<a class="headerlink" href="#20260917-1451-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名6]</p>
+<p>已经通知客户提供log 了。</p>
+</div>
+<div class="reply odd">
+<h3 id="20260917-1904-2">2026/09/17 19:04 — [人名2]<a class="headerlink" href="#20260917-1904-2" title="Permanent link">&para;</a></h3>
+<p>Hi [人名6]</p>
+<p>见附件log</p>
+<p>[附件: DownSample死机问题.zip]</p>
+</div>
+<div class="reply even">
+<h3 id="20260921-1841-123">2026/09/21 18:41 — [人名123]<a class="headerlink" href="#20260921-1841-123" title="Permanent link">&para;</a></h3>
+<p>hi, @[邮箱已隐藏] </p>
+<p>有兩件事情要提醒一下
+ # 看起來有patch沒有合對
+ ** 沒有看到以下這條LOG [图片: image-2026-09-21-18-31-34-872.png]
+ ** 從LOG中也沒有看出有加入第二條FUNC_SW_SRC (PPT中的step 2)
+ # 我的patch有一個小錯誤，麻煩在合入patch時修改一下：stream_amv_a2dp
+ ** [图片: image-2026-09-21-18-40-25-866.png]</p>
+<p>麻煩確認以上兩點後在測試看看，謝謝</p>
+</div>
 <div class="ticket-nav">
 <p><span class="nav-disabled">← 上一个工单</span>　<span class="nav-disabled">→ 下一个工单</span></p>
 </div>
